@@ -4,15 +4,6 @@ Backend for Frontend desarrollado en **NestJS 11 + TypeScript** que consume la A
 de últimos sismos de **Gael Cloud / Centro Sismológico Nacional**, transforma la respuesta
 con DTOs y un mapper, y expone un contrato limpio al cliente React.
 
-## Integrantes
-
-> Completar antes de la entrega.
-
-| Nombre completo | Rol USM | Correo |
-| --- | --- | --- |
-| Nombre Integrante 1 | Estudiante de Ingeniería Civil Informática · USM | integrante1@usm.cl |
-| Nombre Integrante 2 | Estudiante de Ingeniería Civil Informática · USM | integrante2@usm.cl |
-
 ## API externa
 
 - URL: `https://api.gael.cloud/general/public/sismos`
